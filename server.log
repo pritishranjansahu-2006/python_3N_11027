@@ -1,0 +1,21 @@
+2026-01-01 10:00:01 INFO Server started successfully
+2026-01-01 10:00:05 INFO User login successful
+2026-01-01 10:01:10 WARNING Disk usage is high
+2026-01-01 10:02:15 ERROR Database connection failed
+2026-01-01 10:03:20 INFO Request processed
+2026-01-01 10:04:25 INFO User logout successful
+2026-01-01 10:05:30 WARNING Memory usage is high
+2026-01-01 10:06:35 ERROR Failed to load configuration file
+2026-01-01 10:07:40 INFO Cache cleared
+2026-01-01 10:08:45 INFO Request processed
+2026-01-01 10:09:50 WARNING Slow response from server
+2026-01-01 10:10:55 ERROR Database connection failed
+2026-01-01 10:12:00 INFO Backup started
+2026-01-01 10:13:05 INFO Backup completed successfully
+2026-01-01 10:14:10 INFO User login successful
+2026-01-01 10:15:15 WARNING Disk usage is high
+2026-01-01 10:16:20 INFO Request processed
+2026-01-01 10:17:25 ERROR Timeout while calling API
+2026-01-01 10:18:30 INFO User logout successful
+2026-01-01 10:19:35 INFO Server shutdown initiated
+2026-01-01 10:20:40 INFO Server stopped
